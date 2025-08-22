@@ -1,0 +1,29 @@
+version: '3'
+
+services:
+  bc-service:
+    container_name: bc-service
+    build: bc-service/.
+    restart: unless-stopped
+    environment:
+      JAVA_OPTS: -Xdebug -agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=*:7002
+    ports:
+      - "8080:8080"
+      - "7002:7002"
+
+#  bc-frontend:
+#    build: ./bond-calculator-frontend
+#    container_name: bc-frontend
+#    ports:
+#      - "3000:3000"
+#    depends_on:
+#      - bc-service
+#    environment:
+#      - NODE_ENV=production
+#    restart: unless-stopped
+  bond-simulator:
+    build: bond-simulator/.
+    ports:
+      - "3000:3000"
+    container_name: bond-simulator
+    restart: unless-stopped
