@@ -22,7 +22,7 @@ services:
 #      - NODE_ENV=production
 #    restart: unless-stopped
   bond-simulator:
-    build: bond-simulator/.
+    build: bond-calculator-front/.
     ports:
       - "3000:3000"
     container_name: bond-simulator

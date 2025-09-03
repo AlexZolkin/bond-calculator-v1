@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/modules/bc-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/bc-service.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/bond-calculator-service.main.iml" filepath="$PROJECT_DIR$/.idea/modules/bond-calculator-service.main.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/bonds_calculator.iml" filepath="$PROJECT_DIR$/.idea/bonds_calculator.iml" />
     </modules>
   </component>
