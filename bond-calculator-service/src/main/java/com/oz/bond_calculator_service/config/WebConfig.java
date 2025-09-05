@@ -1,4 +1,4 @@
-package com.oz.bond_calculator_service;
+package com.oz.bond_calculator_service.config;
 
 import org.springframework.context.annotation.Configuration;
 import org.springframework.web.servlet.config.annotation.CorsRegistry;

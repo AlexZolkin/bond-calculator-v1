@@ -1,4 +1,4 @@
-package com.oz.bond_calculator_service;
+package com.oz.bond_calculator_service.data;
 
 import java.math.BigDecimal;
 import java.util.List;
